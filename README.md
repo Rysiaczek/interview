@@ -202,6 +202,9 @@
    5.  What's Hidden Behind the Hook?
 
           Behind a custom hook, there is reusable logic that uses React hooks to manage state, handle side effects, or share functionality between components. It allows us to extract component logic into a separate function and reuse it without duplicating code.
+   6. Difference of useMemo and memo 
+
+         useMemo memoizes a calculated value between renders, while React.memo memoizes a component and prevents unnecessary re-renders when its props haven't changed.
 
 ## Node
 
