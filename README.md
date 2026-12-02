@@ -188,14 +188,19 @@
 ## React
 
    1. What is the Virtual DOM?
+
          The Virtual DOM is a lightweight copy of the real DOM stored in memory. React uses it to compare UI changes and efficiently update the real DOM instead of manually manipulating the entire DOM.
    2. What is the difference between useState and useReducer?
-           useState is used for simple state management, while useReducer is better for complex state logic involving multiple actions, for example, managing a shopping cart where we can add, remove, or update products. useState uses a setter function, whereas useReducer uses dispatched actions and a reducer function.
+
+         useState is used for simple state management, while useReducer is better for complex state logic involving multiple actions, for example, managing a shopping cart where we can add, remove, or update products. useState uses a setter function, whereas useReducer uses dispatched actions and a reducer function.
    3. What is the difference between useMemo and useCallback?
-           useMemo memoizes a value, while useCallback memoizes a function. Both help optimize performance by avoiding unnecessary recalculations or function recreations between renders. For example, useMemo can cache an expensive calculation, while useCallback can prevent a function from being recreated when passed to a child component.
+
+         useMemo memoizes a value, while useCallback memoizes a function. Both help optimize performance by avoiding unnecessary recalculations or function recreations between renders. For example, useMemo can cache an expensive calculation, while useCallback can prevent a function from being recreated when passed to a child component.
    4. Helper vs custom hook?
-           If it uses other hooks internally, it's a custom hook. Hooks can be used within React components or other hooks, while helper functions can be used in regular JavaScript/TypeScript code. The difference is the use prefix, for example, useChange.
-   5.  What's Hidden Behind the Hook
+
+         If it uses other hooks internally, it's a custom hook. Hooks can be used within React components or other hooks, while helper functions can be used in regular JavaScript/TypeScript code. The difference is the use prefix, for example, useChange.
+   5.  What's Hidden Behind the Hook?
+
           Behind a custom hook, there is reusable logic that uses React hooks to manage state, handle side effects, or share functionality between components. It allows us to extract component logic into a separate function and reuse it without duplicating code.
 
 ## Node
